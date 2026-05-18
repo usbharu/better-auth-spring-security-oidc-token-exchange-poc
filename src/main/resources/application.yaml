@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: better-auth-idp
+  datasource:
+    url: jdbc:h2:file:./data/better-auth-idp;AUTO_SERVER=TRUE;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+  sql:
+    init:
+      mode: never
+
+server:
+  port: 8080
+
+app:
+  tenant-service:
+    base-url: ${TENANT_SERVICE_BASE_URL:http://localhost:8080/mock-tenant-service}
+  event-service:
+    base-url: ${EVENT_SERVICE_BASE_URL:http://localhost:8080/mock-event-service}

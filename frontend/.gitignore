@@ -1,0 +1,8 @@
+.next/
+node_modules/
+.npm-cache/
+tsconfig.tsbuildinfo
+auth.sqlite
+auth.sqlite-*
+.env*.local
+!.env.local.example
